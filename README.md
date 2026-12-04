@@ -2,11 +2,9 @@
 
 ## Project Description
 
-This project is part of the Dear Data 100 Creative Coding
-assignment.
+This project is part of the Dear Data 100 Creative Coding assignment.
 
-I am collecting observations of things that I see while
-travelling on the road.
+I collected observations of things that I see while travelling on the road.
 
 Each observation records:
 
@@ -16,10 +14,10 @@ Each observation records:
 - Category
 - Colour
 
-The current dataset contains 25 observations collected
-between 20 October and 24 October 2026.
+The final dataset contains 100 observations.
 
-The data is being visualised using Processing.
+The data is visualised using Processing, with different shapes representing categories and colours representing the observed objects.
 
-The project will continue to collect observations until
-at least 100 data points have been recorded.
+Users can click on the category buttons to filter the observations or select "All" to display the complete dataset.
+
+The sketch uses a `RoadObservation` class and objects to store and display the data.
